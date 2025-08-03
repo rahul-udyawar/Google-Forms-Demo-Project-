@@ -128,6 +128,7 @@ public class TestCases {
 
         // Verify success message
         Wrappers.verifySuccess(success_banner);
+        
     }
 
     @AfterTest
